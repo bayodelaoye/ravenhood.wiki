@@ -30,4 +30,4 @@
 
 - [x] Containerize for Docker (optional)
 
-- [x] Set up storage (hopefully w AWS S3) (optional) 
+- [ ] Set up storage (hopefully w AWS S3) (optional) 
