@@ -16,18 +16,18 @@
   - add initials to beginning of feature branch
   - wd/stocks : yes use this convention
 
-- [ ] Set up environment and file structure
+- [x] Set up environment and file structure
 
-- [ ] Create requirements.txt (include yfinance)
+- [x] Create requirements.txt (include yfinance)
 
-- [ ] Set up authentication via starter
+- [x] Set up authentication via starter
 
-- [ ] Create models
+- [x] Create models
 
-- [ ] Create the front end routing (hopefully w loaders)
+- [x] Create the front end routing (hopefully w loaders)
 
-- [ ] Set up for deploy (hopefully w AWS EB)
+- [x] Set up for deploy (hopefully w AWS EB)
 
-- [ ] Containerize for Docker (optional)
+- [x] Containerize for Docker (optional)
 
-- [ ] Set up storage (hopefully w AWS S3) (optional) 
+- [x] Set up storage (hopefully w AWS S3) (optional) 
